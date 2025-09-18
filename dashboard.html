@@ -1,0 +1,113 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Deepfake Detection Dashboard</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+  <h1 class="dashboard-title">Deepfake Detection Dashboard</h1>
+</header>
+<main>
+  <section class="upload-section">
+    <div id="drop-zone">
+      <p>Drop your image here or</p>
+      <button id="choose-file" class="btn">Choose File</button>
+      <input type="file" id="file-input" accept="image/png, image/jpeg, image/webp" hidden />
+    </div>
+    <div id="result" class="result-box" hidden>
+      <h3>Detection Result</h3>
+      <p><strong>Classification:</strong> <span id="classification"></span></p>
+      <p><strong>Confidence Level:</strong> <span id="confidence"></span></p>
+      <p><strong>Detection Criteria:</strong></p>
+      <ul id="criteria-list"></ul>
+    </div>
+  </section>
+</main>
+<div class="contact-support">Cyber Help Support: <a href="mailto:support@deepfakedetector.com">support@deepfakedetector.com</a></div>
+<script src="dashboard.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Deepfake Detection Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="dashboard-header">
+    <div class="dashboard-title">
+      <h1>Deepfake Detector</h1>
+      <span class="username">User: abc@gmail.com</span>
+    </div>
+    <div class="mode-toggle">
+      <label class="switch" title="Toggle dark/light mode">
+        <input type="checkbox" id="modeToggle" />
+        <span class="slider round"></span>
+      </label>
+    </div>
+  </header>
+
+  <!-- <nav class="auth-links">
+    <a href="login.html">Login</a> | <a href="signup.html">Sign Up</a>
+  </nav> -->
+
+  <main class="dashboard-main">
+    <section class="left-panel">
+      <div id="drop-zone" class="upload-box">
+        <p>Drop your image here or</p>
+        <button id="choose-file" class="btn">Choose Image</button>
+        <input type="file" id="file-input" accept="image/png, image/jpeg, image/webp" hidden />
+      </div>
+      <div class="upload-box" id="video-upload">
+        <p>Or upload a video</p>
+        <button id="choose-video" class="btn">Choose Video</button>
+        <input type="file" id="video-input" accept="video/mp4, video/webm" hidden />
+        <video id="video-preview" controls style="display:none; width: 100%; margin-top: 10px;"></video>
+      </div>
+    </section>
+
+    <section class="right-panel">
+      <div class="activity-box">
+        <h3>Activity / History</h3>
+        <ul id="activity-list"></ul>
+      </div>
+
+      <div class="model-info">
+        <h3>How This Model Works</h3>
+        <ul>
+          <li>Analyzes pixel patterns and noise inconsistencies</li>
+          <li>Checks embedded metadata for signs of manipulation</li>
+          <li>Utilizes AI-driven texture and color distribution analysis</li>
+          <li>Detects morphed image metadata mismatches</li>
+          <li>Detects irregularities in video frame sequences and audio sync</li>
+          <li>Uses ensemble scoring combining heuristics & CNN features</li>
+          <li>Adaptive system improves detection over time</li>
+        </ul>
+      </div>
+    </section>
+
+
+
+  </main>
+
+  <div class="contact-support">Cyber Help Support: <a href="mailto:support@deepfakedetector.com">support@deepfakedetector.com</a></div>
+
+  <script>
+    // Redirect to login if not logged in
+    if (!sessionStorage.getItem('loggedIn')) {
+      window.location.href = "login.html";
+    }
+  </script>
+
+  <script src="dashboard.js"></script>
+</body>
+
+</html>
